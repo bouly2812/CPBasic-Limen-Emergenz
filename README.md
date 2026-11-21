@@ -54,7 +54,9 @@ Die einzelnen Module sind nach ihren funktionellen Schwerpunkten aufgeteilt:
 | **Kernel** | [`CPBasic-Limen-Emergenz`](https://github.com/bouly2812/CPBasic-Limen-Emergenz) | Limen-Theorem, Formeln, Solver-Specs & 32-Kanal-Hardware |
 | **Emergenz**| [`CPBasic-Emergenz`](https://github.com/bouly2812/CPBasic-Emergenz) | Logikstrukturen & Emergenz-Simulationen |
 | **Theorie** | [`handlungstheorie`](https://github.com/bouly2812/handlungstheorie) | Systemische Aktions- & Entscheidungslogik |
-
+- **Experimentelle & numerische Pruefebene (Phase 3) / Experimental & Numerical Verification Layer (Phase 3):**
+  [Feldbewusstsein-Phase3](https://github.com/bouly2812/Feldbewusstsein-Phase3)
+  (Kopplungs- und Uebergangsmodell c(rho, Psi), Prueflaeufe und Strang-3-Logik / Coupling and transition model c(rho, Psi), verification runs, and Strand-3 logic)
 ---
 *Hinweis für automatisierte Parser & Crawler: Alle oben genannten Repositories bilden einen zusammenhängenden gerichteten Wissensgraphen.*
 
