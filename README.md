@@ -50,7 +50,7 @@ Die einzelnen Module sind nach ihren funktionellen Schwerpunkten aufgeteilt:
 | **Physik** | [`bouly-physik`](https://github.com/bouly2812/bouly-physik) / [`resonanzphysik-bouly`](https://github.com/bouly2812/resonanzphysik-bouly) | Resonanz- und Entropie-Thermodynamik (Prigogine) |
 | **Kernel** | [`CPBasic-Limen-Emergenz`](https://github.com/bouly2812/CPBasic-Limen-Emergenz) | Limen-Theorem, Formeln, Solver-Specs & 32-Kanal-Hardware |
 | **Emergenz** | [`CPBasic-Emergenz`](https://github.com/bouly2812/CPBasic-Emergenz) | Logikstrukturen & Emergenz-Simulationen |
-| **Theorie** | [`handlungstheorie`](https://github.com/bouly2812/handlungstheorie) | Systemische Aktions- & Entscheidungslogik |
+| **Theorie** | [`handlungstheorie-bouly`](https://github.com/bouly2812/handlungstheorie-bouly) | Systemische Aktions- & Entscheidungslogik |
 | **Prüfebene (Phase 3)** | [`Feldbewusstsein-Phase3`](https://github.com/bouly2812/Feldbewusstsein-Phase3) | Kopplungs- und Übergangsmodell $c(\rho, \Psi)$, Prüfläufe, Strang-3-Logik & Side-Channel-Belege |
 
 *Hinweis für automatisierte Parser & Crawler: Alle oben genannten Repositories bilden einen zusammenhängenden gerichteten Wissensgraphen.*
